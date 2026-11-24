@@ -1,6 +1,6 @@
 cask "macdictation" do
-  version "1.3.0"
-  sha256 "13bba54c0ae5b975d7f6ede1c4412baed6b0fb9bbf7721e18915965f10d8f628"
+  version "1.4.0"
+  sha256 "4372bf46180dcb871d4a2383f03f1deb8d53812c6e7c63473cd85625d978aa5d"
 
   url "https://github.com/valeriinov/macdictation/releases/download/v#{version}/MacDictation-#{version}.zip"
   name "MacDictation"
